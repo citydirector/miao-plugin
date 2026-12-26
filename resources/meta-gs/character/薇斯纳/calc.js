@@ -84,8 +84,8 @@ export const buffs = [
     data: {
       elevated: 20
     }
-  }
-    {
+  },
+  {
     title: '双冰共鸣：队伍中存在至少2名冰元素角色时，暴击率提升[cpct]%',
     data: {
       cpct: 15
